@@ -1,7 +1,10 @@
 ---
 title: "Introducing Elevion, a new project from Team Arbitra"
-tags: opensource
+tags: hackathon
+cover_image: docs/assets/banner.png
 ---
+
+![Elevion](docs/assets/banner.png)
 
 At our company hackathon this week, Team Arbitra started building **Elevion**.
 
