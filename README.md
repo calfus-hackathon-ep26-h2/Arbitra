@@ -8,11 +8,6 @@
 
 Treat your Oracle reports like code: pull requests, plain-English review, risk scoring, backups and automatic rollback.
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![CI](https://github.com/Arbitra/elevion/actions/workflows/ci.yml/badge.svg)](https://github.com/Arbitra/elevion/actions)
-[![Python](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
-[![Try in Codespaces](https://img.shields.io/badge/try%20it-Codespaces-black?logo=github)](https://codespaces.new/Arbitra/elevion)
-
 <!-- Add a GIF of the PR comment appearing here once the demo is recorded: docs/assets/demo.gif -->
 
 </div>
